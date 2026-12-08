@@ -26,7 +26,7 @@ public:
         if(k == 0) {
             return head;
         }
-
+        
         tail->next = head;
         int steps = len - k;
         ListNode* newTail = head;
