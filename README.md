@@ -94,6 +94,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/manavc1303-cell/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0240-search-a-2d-matrix-ii](https://github.com/manavc1303-cell/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 ## String
 |  |
@@ -127,6 +128,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/manavc1303-cell/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0451-sort-characters-by-frequency](https://github.com/manavc1303-cell/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 ## Bucket Sort
 |  |
@@ -212,6 +214,7 @@
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/manavc1303-cell/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/manavc1303-cell/LeetCode/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/manavc1303-cell/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0061-rotate-list](https://github.com/manavc1303-cell/LeetCode/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/manavc1303-cell/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/manavc1303-cell/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
@@ -223,4 +226,12 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/manavc1303-cell/LeetCode/tree/master/0141-linked-list-cycle) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/manavc1303-cell/LeetCode/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/manavc1303-cell/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
