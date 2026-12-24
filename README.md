@@ -59,6 +59,7 @@
 | [0009-palindrome-number](https://github.com/manavc1303-cell/LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/manavc1303-cell/LeetCode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/manavc1303-cell/LeetCode/tree/master/0048-rotate-image) |
+| [0069-sqrtx](https://github.com/manavc1303-cell/LeetCode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/manavc1303-cell/LeetCode/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/manavc1303-cell/LeetCode/tree/master/0509-fibonacci-number) |
 ## Matrix
@@ -74,6 +75,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/manavc1303-cell/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/manavc1303-cell/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/manavc1303-cell/LeetCode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/manavc1303-cell/LeetCode/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/manavc1303-cell/LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/manavc1303-cell/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/manavc1303-cell/LeetCode/tree/master/0162-find-peak-element) |
@@ -284,4 +286,8 @@
 | [0100-same-tree](https://github.com/manavc1303-cell/LeetCode/tree/master/0100-same-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/manavc1303-cell/LeetCode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/manavc1303-cell/LeetCode/tree/master/0199-binary-tree-right-side-view) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/manavc1303-cell/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
