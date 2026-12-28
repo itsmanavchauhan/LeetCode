@@ -128,6 +128,7 @@
 | [0242-valid-anagram](https://github.com/manavc1303-cell/LeetCode/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/manavc1303-cell/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/manavc1303-cell/LeetCode/tree/master/0496-next-greater-element-i) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/manavc1303-cell/LeetCode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -255,6 +256,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/manavc1303-cell/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/manavc1303-cell/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/manavc1303-cell/LeetCode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/manavc1303-cell/LeetCode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -269,6 +271,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/manavc1303-cell/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/manavc1303-cell/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/manavc1303-cell/LeetCode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/manavc1303-cell/LeetCode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -284,6 +287,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/manavc1303-cell/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/manavc1303-cell/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/manavc1303-cell/LeetCode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/manavc1303-cell/LeetCode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 ## DP on Trees
 |  |
 | ------- |
@@ -297,6 +301,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/manavc1303-cell/LeetCode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/manavc1303-cell/LeetCode/tree/master/0199-binary-tree-right-side-view) |
 | [0662-maximum-width-of-binary-tree](https://github.com/manavc1303-cell/LeetCode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/manavc1303-cell/LeetCode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 ## Newton's Method
 |  |
 | ------- |
