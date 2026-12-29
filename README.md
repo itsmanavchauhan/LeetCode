@@ -65,6 +65,7 @@
 | [0189-rotate-array](https://github.com/manavc1303-cell/LeetCode/tree/master/0189-rotate-array) |
 | [0412-fizz-buzz](https://github.com/manavc1303-cell/LeetCode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/manavc1303-cell/LeetCode/tree/master/0509-fibonacci-number) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/manavc1303-cell/LeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 ## Matrix
 |  |
 | ------- |
