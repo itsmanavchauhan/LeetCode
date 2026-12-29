@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/manavc1303-cell/LeetCode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/manavc1303-cell/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0031-next-permutation](https://github.com/manavc1303-cell/LeetCode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/manavc1303-cell/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
@@ -127,6 +128,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/manavc1303-cell/LeetCode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/manavc1303-cell/LeetCode/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/manavc1303-cell/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/manavc1303-cell/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
