@@ -62,6 +62,7 @@
 | [0048-rotate-image](https://github.com/manavc1303-cell/LeetCode/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/manavc1303-cell/LeetCode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/manavc1303-cell/LeetCode/tree/master/0189-rotate-array) |
+| [0412-fizz-buzz](https://github.com/manavc1303-cell/LeetCode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/manavc1303-cell/LeetCode/tree/master/0509-fibonacci-number) |
 ## Matrix
 |  |
@@ -113,6 +114,7 @@
 | [0205-isomorphic-strings](https://github.com/manavc1303-cell/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/manavc1303-cell/LeetCode/tree/master/0242-valid-anagram) |
 | [0402-remove-k-digits](https://github.com/manavc1303-cell/LeetCode/tree/master/0402-remove-k-digits) |
+| [0412-fizz-buzz](https://github.com/manavc1303-cell/LeetCode/tree/master/0412-fizz-buzz) |
 | [0451-sort-characters-by-frequency](https://github.com/manavc1303-cell/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/manavc1303-cell/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/manavc1303-cell/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -210,6 +212,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/manavc1303-cell/LeetCode/tree/master/0054-spiral-matrix) |
+| [0412-fizz-buzz](https://github.com/manavc1303-cell/LeetCode/tree/master/0412-fizz-buzz) |
 | [0735-asteroid-collision](https://github.com/manavc1303-cell/LeetCode/tree/master/0735-asteroid-collision) |
 ## Range Minimum/Maximum Query
 |  |
