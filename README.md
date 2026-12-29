@@ -11,6 +11,7 @@
 | [0035-search-insert-position](https://github.com/manavc1303-cell/LeetCode/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/manavc1303-cell/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/manavc1303-cell/LeetCode/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/manavc1303-cell/LeetCode/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/manavc1303-cell/LeetCode/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/manavc1303-cell/LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/manavc1303-cell/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
@@ -66,6 +67,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/manavc1303-cell/LeetCode/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/manavc1303-cell/LeetCode/tree/master/0054-spiral-matrix) |
 | [0085-maximal-rectangle](https://github.com/manavc1303-cell/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/manavc1303-cell/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [1901-find-a-peak-element-ii](https://github.com/manavc1303-cell/LeetCode/tree/master/1901-find-a-peak-element-ii) |
@@ -207,6 +209,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/manavc1303-cell/LeetCode/tree/master/0054-spiral-matrix) |
 | [0735-asteroid-collision](https://github.com/manavc1303-cell/LeetCode/tree/master/0735-asteroid-collision) |
 ## Range Minimum/Maximum Query
 |  |
