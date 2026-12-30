@@ -33,6 +33,7 @@
 | [1539-kth-missing-positive-number](https://github.com/manavc1303-cell/LeetCode/tree/master/1539-kth-missing-positive-number) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/manavc1303-cell/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1901-find-a-peak-element-ii](https://github.com/manavc1303-cell/LeetCode/tree/master/1901-find-a-peak-element-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/manavc1303-cell/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/manavc1303-cell/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 ## Two Pointers
 |  |
@@ -123,6 +124,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/manavc1303-cell/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/manavc1303-cell/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/manavc1303-cell/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/manavc1303-cell/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Trie
 |  |
 | ------- |
@@ -139,6 +141,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/manavc1303-cell/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/manavc1303-cell/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/manavc1303-cell/LeetCode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/manavc1303-cell/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -152,6 +155,7 @@
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/manavc1303-cell/LeetCode/tree/master/0451-sort-characters-by-frequency) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/manavc1303-cell/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Stack
 |  |
 | ------- |
